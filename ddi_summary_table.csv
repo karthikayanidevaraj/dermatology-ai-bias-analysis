@@ -1,0 +1,4 @@
+Skin Tone Group,Benign,Malignant,Total Images,Percent of Dataset,Malignant Rate (%)
+Fitzpatrick I-II,159,49,208,31.7,23.6
+Fitzpatrick III-IV,167,74,241,36.7,30.7
+Fitzpatrick V-VI,159,48,207,31.6,23.2
